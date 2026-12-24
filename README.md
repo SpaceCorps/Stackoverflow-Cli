@@ -1,18 +1,22 @@
-# Stackoverflow CLI (`stackoverflow`)
+# Stack Overflow CLI: search questions and answers from your terminal
+
+[![Stack Overflow CLI: search questions and answers from your terminal](docs/og-image.png)](https://spacecorps.github.io/Stackoverflow-Cli/)
 
 [![CI](https://github.com/SpaceCorps/Stackoverflow-Cli/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/Stackoverflow-Cli/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/Stackoverflow-Cli?color=brightgreen)](https://github.com/SpaceCorps/Stackoverflow-Cli/releases)
 
-A blazing-fast native command-line tool and agent interface for searching and scraping StackOverflow questions and answers via Apify, written in Rust. Features YAML-first output optimized for terminal and LLM readability, raw JSON via `--json`, secure OS keystore credential storage, and multi-account support.
+**Stack Overflow CLI** (`stackoverflow`) searches and scrapes Stack Overflow questions and answers through [Apify](https://apify.com). It is one native Rust binary with YAML output by default, JSON with `--json`, API tokens in the OS keystore and support for several accounts, so scripts and AI agents can look up answers. You need an Apify API token.
 
-Ported from the original C# prototype [`Stackoverflow.Console`](https://github.com/nielsbosma/Stackoverflow.Console) by Niels Bosma to high-performance native Rust under the [SpaceCorps](https://github.com/SpaceCorps) organization.
+Ported to Rust from the original C# prototype [`Stackoverflow.Console`](https://github.com/nielsbosma/Stackoverflow.Console) by Niels Bosma.
+
+[Install](#installation) · [Authentication](#authentication) · [Commands](#commands) · [Documentation](https://spacecorps.github.io/Stackoverflow-Cli/) · [AI agent guide](https://spacecorps.github.io/Stackoverflow-Cli/llms.txt)
 
 ---
 
 ## Features
 
-- ⚡ **Native Speed & Zero Dependencies:** Standalone static binary with 1–3 ms cold start times.
+- ⚡ **Single Native Binary**: Written in Rust, with no .NET, Node.js or Python runtime to install.
 - 🔐 **OS Keystore Integration:** API tokens are stored in macOS Keychain, Windows DPAPI, or Linux Secret Service (`secret-tool`).
 - 🤖 **Agentic Protocol:** Clean YAML on stdout by default; structured JSON with `--json`; deterministic error envelopes on stderr with stable exit codes.
 - 👥 **Multi-Account Safety:** Configure multiple named accounts (`stackoverflow accounts add work`) and target them explicitly with `--account work` (`-a work`).
@@ -180,6 +184,19 @@ Full documentation, guides, and agent discovery manifests are available at:
 - [Full Agent Specification (llms-full.txt)](https://spacecorps.github.io/Stackoverflow-Cli/llms-full.txt)
 - [A2A Agent Card](https://spacecorps.github.io/Stackoverflow-Cli/.well-known/agent-card.json)
 - [AgentSkills Manifest](https://spacecorps.github.io/Stackoverflow-Cli/.well-known/agent-skills/index.json)
+
+---
+
+## More SpaceCorps tools
+
+| Tool | What it does |
+|:---|:---|
+| [Reddit CLI](https://github.com/SpaceCorps/Reddit-Cli) | Search and scrape Reddit communities, posts and comments via Apify. |
+| [Exa CLI](https://github.com/SpaceCorps/Exa-Cli) | Neural search and web retrieval with the Exa API. |
+| [Firecrawl CLI](https://github.com/SpaceCorps/Firecrawl-Cli) | Scrape, crawl and search the web through Firecrawl. |
+| [Product Hunt CLI](https://github.com/SpaceCorps/Producthunt-Cli) | Launches, products and topics from Product Hunt via Apify. |
+
+See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [SpaceCorps](https://spacecorps.tech), the team behind the [Space3d](https://github.com/SpaceCorps/Space3d) game engine and the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/).
 
 ---
 
